@@ -1,0 +1,6 @@
+build/
+transform/build/
+certs/
+.debug-token
+*.ipa
+.DS_Store
